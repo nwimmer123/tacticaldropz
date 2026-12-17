@@ -32,3 +32,6 @@ scripts/11e/cache/
 scripts/11e/cache_new/
 # source PDF for the pipeline -- local only, don't publish it with the site
 newLayouts.pdf
+newMaps.pdf
+scripts/11e/cache_dec/
+__pycache__/

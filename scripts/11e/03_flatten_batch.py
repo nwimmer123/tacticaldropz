@@ -25,7 +25,7 @@ the cleanup note.
 import json, math, os
 
 CACHE_DIR = os.environ.get("E11_CACHE", os.path.join(os.path.dirname(__file__), "cache"))
-OUT_DIR = os.environ.get("E11_DATA", r"C:\Users\nxw05\Projects\tacticaldropz\data\terrain\11e")
+OUT_DIR = os.environ.get("E11_DATA", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "terrain", "11e"))
 
 
 def rotate(pt, board_w):
